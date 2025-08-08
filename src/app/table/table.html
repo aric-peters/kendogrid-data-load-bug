@@ -1,0 +1,14 @@
+<p>table works!</p>
+<kendo-grid
+  id="table-one"
+  [kendoGridBinding]="tableDataResource.value() ?? []"
+  size="small"
+  scrollable="none"
+  [sortable]="true"
+  [pageSize]="10"
+  [pageable]="true">
+  <kendo-grid-column title="ID" field="id"></kendo-grid-column>
+  <kendo-grid-column title="Company" field="name"></kendo-grid-column>
+  <kendo-grid-column title="Country" field="country"></kendo-grid-column>
+  <kendo-grid-column title="Phone #" field="phone"></kendo-grid-column>
+</kendo-grid>

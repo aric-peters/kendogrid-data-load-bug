@@ -1,0 +1,15 @@
+<p>table-two works!</p>
+<kendo-grid
+  id="table-two"
+  [kendoGridBinding]="tableDataResource.value() ?? []"
+  size="small"
+  scrollable="none"
+  [sortable]="true"
+  [pageSize]="10"
+  [pageable]="true"
+>
+  <kendo-grid-column title="ID" field="id"></kendo-grid-column>
+  <kendo-grid-column title="First Name" field="firstname"></kendo-grid-column>
+  <kendo-grid-column title="Email" field="email"></kendo-grid-column>
+  <kendo-grid-column title="Phone #" field="phone"></kendo-grid-column>
+</kendo-grid>
